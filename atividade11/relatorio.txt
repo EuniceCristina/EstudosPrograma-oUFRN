@@ -1,0 +1,11 @@
+
+Relátorio de cadastros
+
+Quantidade total de estudantes: 5
+Média geral dos estudantes: 5.00
+A menor média foi 3.00 do aluno(a) 123
+A maior média foi 6.50 do aluno(a) 234
+Quantidade de estudantes aprovados: 0
+QUantidade de estudantes em recuperação: 5
+Quantidade de estudantes reprovados: 0
+ Percentual de aprovação em relação ao total de estudante: 0
